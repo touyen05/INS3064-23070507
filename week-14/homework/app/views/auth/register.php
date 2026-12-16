@@ -1,0 +1,3 @@
+<h1>Create account</h1>
+<?php if($error):?><div class="error"><?=h($error)?></div><?php endif;?>
+<form method="post" class="account-form"><input type="hidden" name="csrf" value="<?=h(Csrf::token())?>"><label>Username<input name="username" value="<?=h($username)?>" required autocomplete="username"></label><label>Email<input type="email" name="email" value="<?=h($email)?>" required autocomplete="email"></label><label>Password<input type="password" name="password" minlength="8" required autocomplete="new-password"></label><label>Confirm password<input type="password" name="confirm" required autocomplete="new-password"></label><button class="btn primary">Register</button></form><p class="account-link">Already registered? <a href="index.php?r=auth&a=login">Sign in</a></p>

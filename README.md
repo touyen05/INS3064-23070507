@@ -9,19 +9,19 @@
 
 | Week | Assignment | Code | Video |
 |---|---|---|---|
-| 01 | Exercise | TODO | TODO |
-| 01 | Homework | TODO | TODO |
-| 02 | Exercise | TODO | TODO |
-| 02 | Homework | TODO | TODO |
-| 03 | Exercise | TODO | TODO |
-| 03 | Homework | TODO | TODO |
-| 04 | Exercise | TODO | TODO |
+| 01 | Exercise | [Code](week-01/exercise) | TODO |
+| 01 | Homework | [Code](week-01/homework) | TODO |
+| 02 | Exercise | [Code](week-02/exercise) | TODO |
+| 02 | Homework | [Code](week-02/homework) | TODO |
+| 03 | Exercise | [Code](week-03/exercise) | TODO |
+| 03 | Homework | [Code](week-03/homework) | TODO |
+| 04 | Exercise | [Code](week-04/exercise) | TODO |
 | 04 | Homework | [Code](week-04/homework) | TODO |
-| 05 | Exercise | TODO | TODO |
+| 05 | Exercise | [Code](week-05/exercise) | TODO |
 | 05 | Homework | [Code](week-05/homework) | TODO |
-| 06 | Exercise | TODO | TODO |
+| 06 | Exercise | [Code](week-06/exercise) | TODO |
 | 06 | Homework | [Code](week-06/homework) | TODO |
-| 07 | Exercise | TODO | TODO |
+| 07 | Exercise | [Code](week-07/exercise) | TODO |
 | 07 | Homework | [Code](week-07/homework) | TODO |
 
 ## Later weeks

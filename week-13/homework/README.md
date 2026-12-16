@@ -20,10 +20,12 @@ Add registration, login/logout, sessions, a profile page, change password and Re
 A session-based login system that protects product and category pages and lets users update their email and password.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to implement registration and login with password hashing using PHP's password_hash and password_verify functions instead of storing plain text passwords.
+I practiced using PHP sessions to keep a user logged in and to protect pages so only logged-in users can access the product management pages.
+I learned how a 'Remember me' feature works using a long-lived cookie together with a token stored in the database.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My protected pages were still accessible without logging in. I fixed it by adding a check at the top of each controller that redirects to the login page if no user is stored in the session.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/F0JKLmzoCrM

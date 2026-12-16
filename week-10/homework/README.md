@@ -23,10 +23,12 @@ Build a contact manager with PDO: add, list/search/sort, edit and delete contact
 A CRUD app using PDO prepared statements, server-side validation, duplicate-email check and output escaping.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to connect to MySQL from PHP using PDO instead of the older mysqli functions, and why PDO prepared statements protect against SQL injection.
+I practiced building a full CRUD flow: listing contacts with search and sort, adding, editing and deleting them.
+I learned to check for a duplicate email before inserting a new contact, and to escape output with htmlspecialchars to prevent XSS.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My search feature was not working with LIKE queries because I forgot to wrap the search term with % wildcards. I fixed it by concatenating % on both sides of the bound parameter before binding it to the prepared statement.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/EETQ2umOxMU

@@ -21,10 +21,12 @@ Harden the product app: CSRF protection, XSS escaping, prepared statements, secu
 The Homework 13 app with CSRF tokens, output escaping, security headers, login rate limiting and hardened file uploads.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how CSRF tokens work: generating a random token per session and checking it on every form submission to block requests from other sites.
+I practiced adding HTTP security headers like X-Frame-Options and X-Content-Type-Options to reduce common attacks such as clickjacking.
+I learned how to limit login attempts per user to slow down brute-force attacks, building on the rate limiting idea from Week 9.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My forms stopped working after adding CSRF protection because I forgot to include the hidden token field in one of the forms. I fixed it by adding the CSRF token input to every form and checking it in the matching controller action.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/adFCYv9q8E0

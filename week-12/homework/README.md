@@ -20,10 +20,12 @@ Build a product management system with MVC and PDO: product and category CRUD, i
 Product and category CRUD with validated image upload (type and size checks, random file names), search, category filter and 10 items per page.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to handle file uploads safely in PHP: checking the file type and size, and renaming the file randomly so users cannot guess or overwrite other files.
+I practiced building search, category filtering and pagination together in one product listing page.
+I learned how to organize a bigger MVC project with separate models and controllers for products and categories.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My image upload first accepted any file type, which was a security risk. I fixed it by checking the uploaded file's MIME type and extension against an allow-list before moving it to the uploads folder.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/a6J2H86VzWk

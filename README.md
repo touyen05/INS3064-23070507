@@ -2,7 +2,7 @@
 
 - **Class code:** INS306404
 - **GitHub repo:** https://github.com/touyen05/INS3064-23070507
-- **YouTube playlist:** TODO: paste full playlist URL
+- **YouTube playlist:** https://www.youtube.com/playlist?list=PLObf-cwkE_A0
 - **Previous repository name:** 23070507_INS306404_-DOTOUYEN
 
 ## Submissions (Weeks 1–7, midterm)
@@ -16,24 +16,24 @@
 | 03 | Exercise | [Code](week-03/exercise) | TODO |
 | 03 | Homework | [Code](week-03/homework) | TODO |
 | 04 | Exercise | [Code](week-04/exercise) | TODO |
-| 04 | Homework | [Code](week-04/homework) | TODO |
+| 04 | Homework | [Code](week-04/homework) | [Video](https://youtu.be/eHEQiqOfg0o) |
 | 05 | Exercise | [Code](week-05/exercise) | TODO |
-| 05 | Homework | [Code](week-05/homework) | TODO |
+| 05 | Homework | [Code](week-05/homework) | [Video](https://youtu.be/eyz01X2-Bx0) |
 | 06 | Exercise | [Code](week-06/exercise) | TODO |
-| 06 | Homework | [Code](week-06/homework) | TODO |
+| 06 | Homework | [Code](week-06/homework) | [Video](https://youtu.be/X86H5wkyr88) |
 | 07 | Exercise | [Code](week-07/exercise) | TODO |
-| 07 | Homework | [Code](week-07/homework) | TODO |
+| 07 | Homework | [Code](week-07/homework) | [Video](https://youtu.be/6fFUY_EL0YY) |
 
 ## Later weeks
 
 | Week | Assignment | Code | Video |
 |---|---|---|---|
-| 09 | Homework | [Code](week-09/homework) | TODO |
-| 10 | Homework | [Code](week-10/homework) | TODO |
-| 11 | Homework | [Code](week-11/homework) | TODO |
-| 12 | Homework | [Code](week-12/homework) | TODO |
-| 13 | Homework | [Code](week-13/homework) | TODO |
-| 14 | Homework | [Code](week-14/homework) | TODO |
+| 09 | Homework | [Code](week-09/homework) | [Video](https://youtu.be/yb_e0-fQ7HI) |
+| 10 | Homework | [Code](week-10/homework) | [Video](https://youtu.be/EETQ2umOxMU) |
+| 11 | Homework | [Code](week-11/homework) | [Video](https://youtu.be/Z-e7UOmBRXU) |
+| 12 | Homework | [Code](week-12/homework) | [Video](https://youtu.be/a6J2H86VzWk) |
+| 13 | Homework | [Code](week-13/homework) | [Video](https://youtu.be/F0JKLmzoCrM) |
+| 14 | Homework | [Code](week-14/homework) | [Video](https://youtu.be/adFCYv9q8E0) |
 
 ## Original submission dates
 

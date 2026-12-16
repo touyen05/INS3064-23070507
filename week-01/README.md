@@ -4,6 +4,6 @@
 - Homework: [folder](homework) · video: TODO
 
 ## Key things I learned
-1. TODO
-2. TODO
-3. TODO
+1. Using PHP variables and string concatenation to build dynamic pages.
+2. Mixing PHP logic with HTML using short echo tags.
+3. Using arrays and foreach loops to avoid repeating HTML.

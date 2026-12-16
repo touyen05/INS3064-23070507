@@ -20,10 +20,12 @@ Design an online bookstore database (10 tables, M:N junctions for books↔author
 A normalised (3NF) schema with PK, FK, NOT NULL, UNIQUE, CHECK and DEFAULT constraints and sample data for every table.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to design a bookstore database with tables for books, authors, customers and orders, and how to draw an ERD to plan it first.
+I practiced deciding which relationships are one-to-many versus many-to-many, like books and authors.
+I understood why planning the ERD before writing SQL makes the CREATE TABLE statements much easier to write correctly.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+I was not sure how to represent the many-to-many relationship between books and authors. I solved it by creating a separate junction table (book_authors) that links book IDs and author IDs together.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/X86H5wkyr88

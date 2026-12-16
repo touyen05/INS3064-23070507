@@ -16,10 +16,12 @@ Compute average, highest, lowest and letter grade for 5 students and rank them.
 A ranked HTML table sorted by average with coloured letter grades. Edge cases covered: identical scores, a zero and a perfect 100.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to store multiple students and their scores in a PHP array of arrays, then loop through it with foreach to calculate statistics.
+I practiced calculating an average with array_sum() and count(), and finding the highest and lowest value with max() and min().
+I learned how to turn a numeric average into a letter grade using an if-elseif chain.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My average calculation was giving a wrong result because I divided by the wrong count. I fixed it by making sure I used count() on the same scores array I summed with array_sum().
 
 ## Demo video
 TODO: paste YouTube link

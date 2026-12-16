@@ -1,9 +1,9 @@
 # Week 05 — Introduction to SQL
 
 - Exercise: [folder](exercise) · video: TODO
-- Homework: [folder](homework) · video: TODO
+- Homework: [folder](homework) · video: https://youtu.be/eyz01X2-Bx0
 
 ## Key things I learned
-1. TODO
-2. TODO
-3. TODO
+1. Practicing basic CRUD statements: INSERT, UPDATE, DELETE.
+2. Using JOIN to combine data from multiple tables.
+3. Summarizing data with GROUP BY and aggregate functions.

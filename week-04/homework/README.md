@@ -18,10 +18,12 @@ Create a University Course Registration database with departments, instructors, 
 A re-runnable SQL script that creates 6 related tables with primary/foreign keys, a CHECK constraint on grades and Vietnamese sample data.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to design a university database with tables for students, courses and enrollments, connected with foreign keys.
+I practiced normalizing data so that information like course names is not repeated in every row.
+I understood why foreign key constraints help keep data consistent between related tables.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+I initially got a foreign key constraint error because I tried to create the enrollments table before the students and courses tables existed. I solved it by creating the tables in the correct order, parent tables first.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/eHEQiqOfg0o

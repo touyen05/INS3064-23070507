@@ -4,6 +4,6 @@
 - Homework: [folder](homework) · video: TODO
 
 ## Key things I learned
-1. TODO
-2. TODO
-3. TODO
+1. Validating form input on the server with filter_var().
+2. Using PHP sessions to pass data between pages.
+3. Handling errors gracefully, like division by zero and failed logins.

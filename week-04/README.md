@@ -1,9 +1,9 @@
 # Week 04 — Introduction to MySQL
 
 - Exercise: [folder](exercise) · video: TODO
-- Homework: [folder](homework) · video: TODO
+- Homework: [folder](homework) · video: https://youtu.be/eHEQiqOfg0o
 
 ## Key things I learned
-1. TODO
-2. TODO
-3. TODO
+1. Writing CREATE TABLE statements with primary and foreign keys.
+2. Making SQL scripts re-runnable with DROP DATABASE IF EXISTS.
+3. Creating parent tables before child tables to satisfy foreign keys.

@@ -19,10 +19,12 @@ Exercise A `student_management`, B `shop_db`, C (bonus) `library_db`.
 Three small databases with primary keys, foreign keys, UNIQUE, ENUM, DECIMAL and default values, plus sample data.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I practiced writing CREATE TABLE statements with primary keys and foreign keys to connect related tables, such as students and library, and shop.
+I learned the importance of adding DROP DATABASE IF EXISTS before CREATE DATABASE so the script can be run again without errors.
+I understood how choosing the right data types (INT, VARCHAR, DATE) affects how the database stores and validates data.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+When I ran my script a second time, MySQL gave an error that the database already existed. I fixed it by adding DROP DATABASE IF EXISTS at the start of each script.
 
 ## Demo video
 TODO: paste YouTube link

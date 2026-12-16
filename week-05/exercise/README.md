@@ -19,10 +19,12 @@ Exercise A basic CRUD, B advanced queries, C (bonus) reporting on `shop_db`.
 Query practice on the shop_db products table, from basic CRUD to grouped reports.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I practiced basic CRUD operations in SQL: INSERT to add data, UPDATE to change it, and DELETE to remove it.
+I learned how to write more advanced SELECT queries using WHERE, ORDER BY and LIKE to filter and sort results.
+I understood how to summarize data for a report using GROUP BY together with aggregate functions like COUNT and SUM.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+One of my UPDATE statements changed every row instead of just one. I solved it by always double-checking that I added a WHERE clause before running UPDATE or DELETE.
 
 ## Demo video
 TODO: paste YouTube link

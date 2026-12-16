@@ -19,10 +19,12 @@ Exercise A `hello.php`, B `personal.php` and C (bonus) `greeting.php`.
 Three small PHP pages: output and comments, a styled HTML5 page driven by variables and a foreach loop, and a time-based greeting.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I practiced the basics of PHP syntax: variables, string concatenation with the . operator, and printing output with echo.
+I learned how to use PHP's built-in date() function to get the current hour and change what the page shows based on that value.
+I saw how if-elseif-else chains let a page react differently depending on a condition, instead of always showing the same content.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+At first greeting.php always showed the same greeting no matter what time it was, because I was comparing the hour as a string instead of a number. I fixed it by casting the hour to an integer before comparing it in the if-elseif chain.
 
 ## Demo video
 TODO: paste YouTube link

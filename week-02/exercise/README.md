@@ -19,10 +19,12 @@ Exercise A `bmi.php`, B `multiplication.php`, C (bonus) `primes.php`.
 A BMI calculator with input validation, a coloured multiplication table, and a prime number grid with twin primes highlighted.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I practiced nested for loops to build the multiplication table, where the outer loop controls the row and the inner loop controls the column.
+I learned how to write a small function to check if a number is prime, by testing divisibility up to the square root of the number.
+I understood how simple conditionals (if) can be used to highlight specific table cells, like multiples of 10 or perfect squares.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My prime checker was marking 1 as a prime number, which is wrong. I fixed it by adding a check that returns false immediately when the number is less than 2.
 
 ## Demo video
 TODO: paste YouTube link

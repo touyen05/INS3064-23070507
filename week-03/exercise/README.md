@@ -19,10 +19,12 @@ Exercise A `contact.php`, B `calculator.php`, C (bonus) `login.php`.
 Three form pages that validate input on the server, escape output with htmlspecialchars() and keep user values after submit.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to validate form input on the server side with filter_var(), for example checking that an email address has a valid format.
+I practiced handling division by zero in the calculator by checking the second number before dividing and showing an error message instead of crashing.
+I learned how to use a session variable as a counter to lock the login form after 3 failed attempts.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My calculator crashed with a warning when dividing by zero. I solved it by checking if the second number is 0 before doing the division and showing a friendly error message instead.
 
 ## Demo video
 TODO: paste YouTube link

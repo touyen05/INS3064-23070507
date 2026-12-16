@@ -17,10 +17,12 @@ Write 10 queries on the Homework 04 `university_db` database, each with a purpos
 Ten queries from basic SELECT to a multi-table JOIN, each documented with its purpose and expected result.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to combine data from multiple tables using JOIN to answer questions that need information from more than one table.
+I practiced using GROUP BY with aggregate functions to summarize university data, like counting students per course.
+I understood the difference between INNER JOIN and LEFT JOIN when some related rows might be missing.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My JOIN query was returning duplicate rows. I solved it by checking my join condition more carefully and making sure I was joining on the correct matching columns.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/eyz01X2-Bx0

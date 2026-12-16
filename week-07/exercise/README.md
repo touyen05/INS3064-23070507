@@ -19,10 +19,12 @@ Exercise A JOIN queries, B aggregate reports, C (bonus) complex queries on `shop
 Each file builds shop_db with customers, orders and order_items, then runs the queries.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I practiced writing JOIN queries across multiple tables to answer more complex questions.
+I learned how to use GROUP BY together with HAVING to filter grouped results, for example finding customers with more than a certain number of orders.
+I got my first experience with subqueries, using a query inside another query's WHERE clause.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My HAVING clause was not filtering correctly because I used WHERE instead of HAVING on an aggregated column. I solved it by learning that HAVING must be used to filter after GROUP BY, while WHERE filters before grouping.
 
 ## Demo video
 TODO: paste YouTube link

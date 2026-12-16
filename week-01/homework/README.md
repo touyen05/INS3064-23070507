@@ -16,10 +16,12 @@ Build a single-file personal portfolio page in PHP.
 A one-file portfolio with name, student ID, bio, education, skills with levels, hobbies and a Last updated timestamp (d M Y, H:i).
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to store related data in PHP arrays (for education, skills and hobbies) and loop over them with foreach instead of repeating HTML by hand.
+I practiced mixing PHP and HTML in one file, using short echo tags to print dynamic values inside the markup.
+I learned that date() needs date_default_timezone_set() first, otherwise the 'Last updated' time does not match my real local time.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My 'Last updated' timestamp was showing a time several hours behind my real time. I solved it by adding date_default_timezone_set("Asia/Ho_Chi_Minh") at the top of the file before calling date().
 
 ## Demo video
 TODO: paste YouTube link

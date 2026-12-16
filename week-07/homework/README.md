@@ -17,10 +17,12 @@ Write 10 advanced queries on the Homework 06 bookstore: JOINs, GROUP BY, subquer
 Ten numbered queries using explicit JOINs (no `SELECT *`), subqueries, HAVING, a reporting view and a month-by-month revenue report.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to write 10 different advanced SQL queries on the bookstore database, combining JOIN, GROUP BY and views.
+I practiced creating a SQL view (v_book_sales_summary) to simplify a complex query that I reuse often.
+I understood why selecting specific columns is better practice than using SELECT * when querying a view.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My query using SELECT * from the view returned extra columns I did not need and made the output confusing. I solved it by replacing SELECT * with an explicit list of the columns I actually wanted.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/6fFUY_EL0YY

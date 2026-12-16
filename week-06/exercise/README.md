@@ -19,10 +19,12 @@ Exercise A blog database, B e-commerce database, C (bonus) normalisation.
 Three designs with InnoDB tables, ON DELETE rules, a composite-key junction table, purchase-time price in order_items, and a flat table normalised to 3NF.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I practiced designing database schemas for a blog and an e-commerce site, thinking about which entities need their own table.
+I learned the basic idea of normalization: splitting repeated data into separate tables and linking them with foreign keys.
+I understood how normalizing data avoids storing the same information multiple times and makes updates easier.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+My first e-commerce design repeated the category name in every product row. I solved it by creating a separate categories table and linking products to it with a category_id foreign key.
 
 ## Demo video
 TODO: paste YouTube link

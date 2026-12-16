@@ -4,6 +4,6 @@
 - Homework: [folder](homework) · video: TODO
 
 ## Key things I learned
-1. TODO
-2. TODO
-3. TODO
+1. Using nested loops to build tables like a multiplication grid.
+2. Writing a small function to check if a number is prime.
+3. Calculating averages and assigning grades with arrays and if-elseif.

@@ -19,10 +19,12 @@ Three-step flow with sessions: register, survey, summary.
 A multi-page form that keeps data in $_SESSION, validates on the server, redirects when data is missing and destroys the session on Start Over.
 
 ## What I learned
-TODO: write 2-3 sentences in your own words.
+I learned how to pass data between several pages using PHP sessions, so the survey and summary pages can use what was entered on the registration page.
+I practiced validating a multi-step form, including checking that the password and confirm password fields match.
+I learned how to use session_destroy() to let the user start over and clear previously entered data.
 
 ## Problems and how I solved them
-TODO: describe one real problem you hit and how you solved it.
+After submitting the survey, the summary page showed empty values. I solved it because I had forgotten to call session_start() at the top of summary.php, so it could not read the session data from the previous pages.
 
 ## Demo video
 TODO: paste YouTube link

@@ -34,3 +34,20 @@
 | 12 | Homework | [Code](week-12/homework) | TODO |
 | 13 | Homework | [Code](week-13/homework) | TODO |
 | 14 | Homework | [Code](week-14/homework) | TODO |
+
+## Original submission dates
+
+These assignments were first committed before the repository was reorganised
+(the ZIP files were replaced by extracted source files on 16 Dec 2026).
+See the commit history for the original uploads.
+
+| Assignment | First committed |
+|---|---|
+| Homework 04 | 05 Oct 2026 |
+| Homework 05 | 11 Oct 2026 |
+| Homework 06 | 19 Oct 2026 |
+| Homework 07 | 26 Oct 2026 |
+| Homework 09 | 04 Nov 2026 |
+| Homework 10 | 16 Nov 2026 |
+| Homework 11 | 23 Nov 2026 |
+| Homework 12–14 | 30 Nov 2026 |

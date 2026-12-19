@@ -27,4 +27,4 @@ I learned how to use session_destroy() to let the user start over and clear prev
 After submitting the survey, the summary page showed empty values. I solved it because I had forgotten to call session_start() at the top of summary.php, so it could not read the session data from the previous pages.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/Q9XfIYimm54

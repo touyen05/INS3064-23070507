@@ -27,4 +27,4 @@ I understood how simple conditionals (if) can be used to highlight specific tabl
 My prime checker was marking 1 as a prime number, which is wrong. I fixed it by adding a check that returns false immediately when the number is less than 2.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/uHjVxkn67ho

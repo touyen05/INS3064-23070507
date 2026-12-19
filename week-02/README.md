@@ -1,7 +1,7 @@
 # Week 02 — Programming with PHP
 
-- Exercise: [folder](exercise) · video: TODO
-- Homework: [folder](homework) · video: TODO
+- Exercise: [folder](exercise) · video: https://youtu.be/uHjVxkn67ho
+- Homework: [folder](homework) · video: https://youtu.be/fxX-O7WFHdY
 
 ## Key things I learned
 1. Using nested loops to build tables like a multiplication grid.

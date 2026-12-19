@@ -27,4 +27,4 @@ I saw how if-elseif-else chains let a page react differently depending on a cond
 At first greeting.php always showed the same greeting no matter what time it was, because I was comparing the hour as a string instead of a number. I fixed it by casting the hour to an integer before comparing it in the if-elseif chain.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/y9kQqbTip04

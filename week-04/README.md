@@ -1,6 +1,6 @@
 # Week 04 — Introduction to MySQL
 
-- Exercise: [folder](exercise) · video: TODO
+- Exercise: [folder](exercise) · video: https://youtu.be/6gocdmxZm8U
 - Homework: [folder](homework) · video: https://youtu.be/eHEQiqOfg0o
 
 ## Key things I learned

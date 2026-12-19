@@ -27,4 +27,4 @@ I understood how choosing the right data types (INT, VARCHAR, DATE) affects how 
 When I ran my script a second time, MySQL gave an error that the database already existed. I fixed it by adding DROP DATABASE IF EXISTS at the start of each script.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/6gocdmxZm8U

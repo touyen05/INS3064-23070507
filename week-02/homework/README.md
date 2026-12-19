@@ -24,4 +24,4 @@ I learned how to turn a numeric average into a letter grade using an if-elseif c
 My average calculation was giving a wrong result because I divided by the wrong count. I fixed it by making sure I used count() on the same scores array I summed with array_sum().
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/fxX-O7WFHdY

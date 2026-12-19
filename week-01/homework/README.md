@@ -24,4 +24,4 @@ I learned that date() needs date_default_timezone_set() first, otherwise the 'La
 My 'Last updated' timestamp was showing a time several hours behind my real time. I solved it by adding date_default_timezone_set("Asia/Ho_Chi_Minh") at the top of the file before calling date().
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/Jc122V4iR-c

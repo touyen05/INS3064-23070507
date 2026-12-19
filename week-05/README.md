@@ -1,6 +1,6 @@
 # Week 05 — Introduction to SQL
 
-- Exercise: [folder](exercise) · video: TODO
+- Exercise: [folder](exercise) · video: https://youtu.be/GN1-wov_Aj0
 - Homework: [folder](homework) · video: https://youtu.be/eyz01X2-Bx0
 
 ## Key things I learned

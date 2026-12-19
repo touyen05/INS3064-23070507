@@ -27,4 +27,4 @@ I understood how to summarize data for a report using GROUP BY together with agg
 One of my UPDATE statements changed every row instead of just one. I solved it by always double-checking that I added a WHERE clause before running UPDATE or DELETE.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/GN1-wov_Aj0

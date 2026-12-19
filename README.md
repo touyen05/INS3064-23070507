@@ -9,17 +9,17 @@
 
 | Week | Assignment | Code | Video |
 |---|---|---|---|
-| 01 | Exercise | [Code](week-01/exercise) | TODO |
-| 01 | Homework | [Code](week-01/homework) | TODO |
-| 02 | Exercise | [Code](week-02/exercise) | TODO |
-| 02 | Homework | [Code](week-02/homework) | TODO |
-| 03 | Exercise | [Code](week-03/exercise) | TODO |
-| 03 | Homework | [Code](week-03/homework) | TODO |
-| 04 | Exercise | [Code](week-04/exercise) | TODO |
+| 01 | Exercise | [Code](week-01/exercise) | [Video](https://youtu.be/y9kQqbTip04) |
+| 01 | Homework | [Code](week-01/homework) | [Video](https://youtu.be/Jc122V4iR-c) |
+| 02 | Exercise | [Code](week-02/exercise) | [Video](https://youtu.be/uHjVxkn67ho) |
+| 02 | Homework | [Code](week-02/homework) | [Video](https://youtu.be/fxX-O7WFHdY) |
+| 03 | Exercise | [Code](week-03/exercise) | [Video](https://youtu.be/ANasgh1pQoo) |
+| 03 | Homework | [Code](week-03/homework) | [Video](https://youtu.be/Q9XfIYimm54) |
+| 04 | Exercise | [Code](week-04/exercise) | [Video](https://youtu.be/6gocdmxZm8U) |
 | 04 | Homework | [Code](week-04/homework) | [Video](https://youtu.be/eHEQiqOfg0o) |
-| 05 | Exercise | [Code](week-05/exercise) | TODO |
+| 05 | Exercise | [Code](week-05/exercise) | [Video](https://youtu.be/GN1-wov_Aj0) |
 | 05 | Homework | [Code](week-05/homework) | [Video](https://youtu.be/eyz01X2-Bx0) |
-| 06 | Exercise | [Code](week-06/exercise) | TODO |
+| 06 | Exercise | [Code](week-06/exercise) | [Video](https://youtu.be/3gkYNb1omRk) |
 | 06 | Homework | [Code](week-06/homework) | [Video](https://youtu.be/X86H5wkyr88) |
 | 07 | Exercise | [Code](week-07/exercise) | TODO |
 | 07 | Homework | [Code](week-07/homework) | [Video](https://youtu.be/6fFUY_EL0YY) |

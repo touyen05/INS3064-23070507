@@ -27,4 +27,4 @@ I understood how normalizing data avoids storing the same information multiple t
 My first e-commerce design repeated the category name in every product row. I solved it by creating a separate categories table and linking products to it with a category_id foreign key.
 
 ## Demo video
-TODO: paste YouTube link
+https://youtu.be/3gkYNb1omRk

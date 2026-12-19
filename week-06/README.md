@@ -1,6 +1,6 @@
 # Week 06 — Database Design
 
-- Exercise: [folder](exercise) · video: TODO
+- Exercise: [folder](exercise) · video: https://youtu.be/3gkYNb1omRk
 - Homework: [folder](homework) · video: https://youtu.be/X86H5wkyr88
 
 ## Key things I learned

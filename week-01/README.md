@@ -1,7 +1,7 @@
 # Week 01 — Introduction to PHP
 
-- Exercise: [folder](exercise) · video: TODO
-- Homework: [folder](homework) · video: TODO
+- Exercise: [folder](exercise) · video: https://youtu.be/y9kQqbTip04
+- Homework: [folder](homework) · video: https://youtu.be/Jc122V4iR-c
 
 ## Key things I learned
 1. Using PHP variables and string concatenation to build dynamic pages.
